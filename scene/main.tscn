@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://6xhvf211xbrj"]
+
+[ext_resource type="Script" uid="uid://bkcpaitr6tahs" path="res://script/main.gd" id="1_brvut"]
+[ext_resource type="PackedScene" uid="uid://bm5fd6r62mtrq" path="res://scene/bg.tscn" id="1_wp4xf"]
+[ext_resource type="PackedScene" uid="uid://bgcywnkggjy2a" path="res://scene/ground.tscn" id="2_brvut"]
+[ext_resource type="PackedScene" uid="uid://crk1odb0wcyhb" path="res://scene/dino.tscn" id="3_0ha60"]
+[ext_resource type="PackedScene" uid="uid://1pfo12n4ttkb" path="res://scene/hud.tscn" id="5_0ha60"]
+[ext_resource type="PackedScene" uid="uid://gkaq4q15j415" path="res://scene/game_over.tscn" id="6_4j5ol"]
+
+[node name="Main" type="Node" unique_id=2085484805]
+script = ExtResource("1_brvut")
+
+[node name="Bg" parent="." unique_id=899665194 instance=ExtResource("1_wp4xf")]
+
+[node name="Ground" parent="." unique_id=1337867918 instance=ExtResource("2_brvut")]
+
+[node name="Dino" parent="." unique_id=163823358 instance=ExtResource("3_0ha60")]
+position = Vector2(183, 505)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1191863751]
+position = Vector2(576, 324)
+
+[node name="HUD" parent="." unique_id=852816666 instance=ExtResource("5_0ha60")]
+
+[node name="GameOver" parent="." unique_id=815975798 instance=ExtResource("6_4j5ol")]
+process_mode = 2

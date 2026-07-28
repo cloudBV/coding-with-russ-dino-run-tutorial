@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://1pfo12n4ttkb"]
+
+[ext_resource type="FontFile" uid="uid://ckxx1qw0rb2lb" path="res://assets/fonts/retro.ttf" id="1_s3k51"]
+
+[node name="HUD" type="CanvasLayer" unique_id=852816666]
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=166224441]
+offset_right = 197.0
+offset_bottom = 51.0
+theme_override_fonts/font = ExtResource("1_s3k51")
+theme_override_font_sizes/font_size = 40
+text = "SCORE : "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StartLabel" type="Label" parent="." unique_id=22365466]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -267.5
+offset_top = -25.5
+offset_right = 267.5
+offset_bottom = 25.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_s3k51")
+theme_override_font_sizes/font_size = 40
+text = "PRESS SPACE TO PLAY"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HighScoreLabel" type="Label" parent="." unique_id=398984428]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -331.0
+offset_bottom = 51.0
+grow_horizontal = 0
+theme_override_fonts/font = ExtResource("1_s3k51")
+theme_override_font_sizes/font_size = 40
+text = "HIGH SCORE : "
+horizontal_alignment = 1
+vertical_alignment = 1

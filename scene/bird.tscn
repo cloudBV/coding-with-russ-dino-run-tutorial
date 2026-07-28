@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://b3u4ktivb2heo"]
+
+[ext_resource type="Script" uid="uid://e3r1s77vhu64" path="res://script/bird.gd" id="1_8vsa7"]
+[ext_resource type="Texture2D" uid="uid://dna0demo8exx8" path="res://assets/img/obstacles/Bird.png" id="1_m08wm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8vsa7"]
+atlas = ExtResource("1_m08wm")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4j8m0"]
+atlas = ExtResource("1_m08wm")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_586km"]
+atlas = ExtResource("1_m08wm")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n1efg"]
+atlas = ExtResource("1_m08wm")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5h11f"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8vsa7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4j8m0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_586km")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n1efg")
+}],
+"loop": 1,
+"name": &"flying",
+"speed": 10.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bx8n8"]
+radius = 31.0
+height = 78.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5iqjx"]
+size = Vector2(46, 47)
+
+[node name="Bird" type="Area2D" unique_id=844018375]
+script = ExtResource("1_8vsa7")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1806525185]
+texture_filter = 1
+scale = Vector2(4, 4)
+sprite_frames = SubResource("SpriteFrames_5h11f")
+animation = &"flying"
+autoplay = "flying"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1922022024]
+position = Vector2(18, -5)
+shape = SubResource("CapsuleShape2D_bx8n8")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=517588631]
+position = Vector2(-33, 1.5)
+shape = SubResource("RectangleShape2D_5iqjx")
